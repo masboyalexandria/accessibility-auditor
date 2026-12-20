@@ -87,7 +87,7 @@ Static analysis of the delivered HTML: it cannot verify live keyboard tab order,
 
 ## Get the full skill
 
-**→ [Mas Boy's creator profile on Agensi](https://www.agensi.io/r/MASBOY?to=/creators/masboyalexandria)** — $9.99; the direct listing link replaces this line the moment it goes live.
+**→ [Accessibility Auditor on Agensi](https://www.agensi.io/r/MASBOY?to=/skills/accessibility-auditor-measured-wcag-score-fix-list)** — $9.99, live now.
 
 ## Pair it with
 

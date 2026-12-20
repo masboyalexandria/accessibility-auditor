@@ -6,6 +6,16 @@
 
 This repository is a **showcase**: it shows real output from real runs. The full skill (script + instructions) is available on Agensi.
 
+## Proof (real runs, 2 Dec 2026)
+
+| Subject | Score | Critical/Major/Minor | Sample |
+|---|---|---|---|
+| Yield Snapshot landing page | 98/100 | 0/0/1 | [forge-landing-report.md](sample-output/forge-landing-report.md) |
+| masboyalexandria.hashnode.dev (live) | 92/100 | 0/2/0 | [hashnode-home-report.md](sample-output/hashnode-home-report.md) |
+| Planted-defect fixture (17 violations, 17/17 caught) | 28/100 | 4/7/6 | [broken-page-report.md](sample-output/broken-page-report.md) |
+
+Score formula: 100 - 8xcritical - 4xmajor - 2xminor. Contrast ratios are computed from the page's own CSS (body 15.88:1, CTA 5.76:1 on the landing page; #999-on-white 2.85:1 on the fixture).
+
 ## Sample output (real run, excerpt)
 
 From `broken-page-report.md`:
